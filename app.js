@@ -14,7 +14,7 @@ const key = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, 
 const daysAgo = (n) => { const d = new Date(); d.setDate(d.getDate() - n); return d; };
 const todayKey = () => key(new Date());
 
-const SUPABASE_URL = 'https://supabase.co';
+const SUPABASE_URL = 'https://' + 'ievrnbotjvaosrulmgsu.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_G2bA_p5pGBA3SEhiiNvhIg_DaQ9d6CS';
 const db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
